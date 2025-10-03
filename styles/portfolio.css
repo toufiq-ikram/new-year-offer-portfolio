@@ -1,0 +1,135 @@
+.merriweather-normal {
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth"100;
+}
+
+/* * {
+    margin: 0;
+    padding: 0;
+} */
+
+
+/* Section One Styles */
+#banner-container {
+    border-radius: 16px;
+    background: linear-gradient(200deg, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0) 100%),
+        url("../new-year-offer-resources/images/Banner\ Image.png");
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 80px 150px 80px;
+}
+
+#banner-container .banner-content {
+    width: 735px;
+}
+
+#banner-container .banner-content .tittle {
+    color: rgba(255, 255, 255, 1);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 10px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+#banner-container .banner-content .sub-tittle {
+    color: rgba(255, 255, 255, 1);
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 95px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+/* Section Two Styles */
+
+
+.offer-percentage {
+    color: rgba(255, 0, 0, 1);
+    font-family: Inter;
+    font-size: 88px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.offer-quality {
+    color: rgba(255, 0, 0, 1);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.offer-categories {
+    color: rgba(7, 2, 17, 1);
+    font-family: Inter;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.offer-image {
+    background-image: url('../new-year-offer-resources/images/New\ Year\ Photo.png');
+    background-repeat: no-repeat;
+    height: 500px;
+    background-position: center bottom;
+    margin-top: 58px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .text-center {
+    text-align: center;
+} */
+
+/* banner styles */
+/* .banner-image {
+    height: 600px;
+    weight: 1320px;
+    background-image: url('../new-year-offer-resources/images/Banner\ Image.png');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: 40px;
+    opacity: 100%;
+} */
+
+/* h2,
+h5 {
+    color: white;
+} */
